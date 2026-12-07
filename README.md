@@ -1,4 +1,4 @@
-### Hi, I'm Vladyslav 👋
+### Hi, I'm Vladyslav
 
 Node.js backend developer with 4+ years of commercial experience: NestJS, TypeScript, REST/GraphQL APIs, PostgreSQL, AWS.
 
